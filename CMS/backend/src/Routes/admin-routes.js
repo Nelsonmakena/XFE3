@@ -35,4 +35,5 @@ Router.get("/patient", patientList);
 Router.get("/accounts", accountList);
 //new employee
 Router.put("/employee", newEmployee);
+
 export default Router;

@@ -44,3 +44,45 @@ export const checkAdmin = async (req, res, next) => {
 };
 
 ///role based access
+
+//check doctor
+export const checkDoctor = async (req, res, next) => {
+  const { role } = req.userInfo;
+  try {
+    if (role === "doctor") {
+      return next();
+    }
+    return res.status(401).json({ success: false, message: "unauthorized" });
+  } catch (error) {
+    console.error(error.message);
+    return res.status(500).json({ success: false, message: "server error" });
+  }
+};
+
+//check rescption desk  officer
+export const checkReceptionist = async (req, res, next) => {
+  const { role } = req.userInfo;
+  try {
+    if (role === "receptionist") {
+      return next();
+    }
+    return res.status(401).json({ success: false, message: "unauthorized" });
+  } catch (error) {
+    console.error(error.message);
+    return res.status(500).json({ success: false, message: "server error" });
+  }
+};
+
+//check rescption desk  officer
+export const checkBillingOficcer = async (req, res, next) => {
+  const { role } = req.userInfo;
+  try {
+    if (role === "billingoficer") {
+      return next();
+    }
+    return res.status(401).json({ success: false, message: "unauthorized" });
+  } catch (error) {
+    console.error(error.message);
+    return res.status(500).json({ success: false, message: "server error" });
+  }
+};

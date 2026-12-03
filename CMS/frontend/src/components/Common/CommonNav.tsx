@@ -16,7 +16,7 @@ export default function CommonNav({ navItems, isAdmin }: CommonNavProps) {
     <section className="h-screen flex flex-col relative ">
       {/* logo */}
       <div
-        className={`p-3 h-35 shrink-0  flex flex-col items-center  py-2  ${isAdmin ? "bg-secondary" : "bg-primary"}`}
+        className={`p-3 h-35 shrink-0  flex flex-col items-center justify-center  py-2  ${isAdmin ? "bg-secondary" : "bg-primary"}`}
       >
         <h1>CMS</h1>
       </div>
@@ -39,7 +39,7 @@ export default function CommonNav({ navItems, isAdmin }: CommonNavProps) {
                       <div
                         key={index}
                         onClick={() => navigate(singleItem.path)}
-                        className={`h-12 rounded-md capitalize flex items-center px-4  cursor-pointer ${path === singleItem.path ? "bg-secondary text-white tracking-wide   " : "shadow-xs border border-secondary/10"}`}
+                        className={`h-12 rounded-md capitalize flex items-center px-4  cursor-pointer ${path === singleItem.path ? "bg-secondary text-white tracking-wide   " : "shadow-xs"}`}
                       >
                         <h1>{singleItem.name}</h1>
                       </div>

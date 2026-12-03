@@ -145,7 +145,7 @@ export default function EmployeeRoles() {
         </div>
         {accountRoles.map((role) => {
           return (
-            <div className="rounded-md p-4 transition cursor-pointer shadow-sm">
+            <div className="rounded-md p-4 transition cursor-pointer shadow-sm bg-card">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex min-w-0 items-center gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted/50 text-sm font-semibold">
@@ -163,17 +163,6 @@ export default function EmployeeRoles() {
                     </p>
                   </div>
                 </div>
-              </div>
-
-              <div className="mt-4 flex items-center justify-between">
-                <h1 className="text-[12px] tracking-widest text-muted">
-                  Total employees
-                  <span
-                    className={`font-bold px-2 ${role.employeeCount > 0 ? "text-accent" : "text-destructive"}`}
-                  >
-                    {/* {role.employeeCount} */}
-                  </span>
-                </h1>
               </div>
             </div>
           );
